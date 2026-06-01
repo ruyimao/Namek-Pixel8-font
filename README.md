@@ -21,7 +21,6 @@ Copyright (c) 2026 ruyimao. All rights reserved.
 
 如需授权，请通过以下方式联系：
 - 邮箱：ruyimao@qq.com
-- （可选添加你的其他联系方式）
 
 ---
 
@@ -42,4 +41,4 @@ Without prior written permission from the copyright holder, you may not:
 
 For licensing inquiries, please contact:
 - Email: ruyimao@qq.com
-- (Optional: Add other contact information)
+
